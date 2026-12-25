@@ -1,0 +1,18 @@
+#ok plot=0
+#stat mode=ring raw=281 mv=226 raw2=0 total=508112 drop=0 avail=0 cap=2048 wrap=15878 err=0
+poll: #ok mode=poll | #stat mode=poll raw=279 mv=224 raw2=0 total=65 drop=0 avail=0 cap=1 wrap=0 err=0
+int: #ok mode=int | #stat mode=int raw=275 mv=221 raw2=0 total=30752 drop=0 avail=2 cap=2048 wrap=0 err=0
+ring: #ok mode=ring | #stat mode=ring raw=281 mv=226 raw2=0 total=15424 drop=0 avail=0 cap=2048 wrap=482 err=0
+double: #ok mode=double | #stat mode=double raw=270 mv=217 raw2=0 total=15360 drop=0 avail=960 cap=2048 wrap=15 err=0
+single: #ok mode=single | #stat mode=single raw=271 mv=218 raw2=0 total=15360 drop=15240 avail=0 cap=256 wrap=60 err=0
+inj: #ok mode=inj | #stat mode=inj raw=277 mv=223 raw2=1376 total=15360 drop=15241 avail=0 cap=256 wrap=60 err=0
+dual: #ok mode=dual | #stat mode=dual raw=283 mv=228 raw2=1448 total=10288 drop=0 avail=0 cap=1024 wrap=321 err=0
+tim: #ok mode=tim | #stat mode=tim raw=272 mv=219 raw2=0 total=65 drop=0 avail=0 cap=1 wrap=0 err=0
+ring: #ok mode=ring | #stat mode=ring raw=275 mv=221 raw2=0 total=15456 drop=0 avail=0 cap=2048 wrap=483 err=0
+#ok drain=0
+#stat mode=ring raw=277 mv=223 raw2=0 total=53472 drop=21696 avail=2048 cap=2048 wrap=1671 err=0
+#ok drain=1
+#stat mode=ring raw=265 mv=213 raw2=0 total=100960 drop=33680 avail=0 cap=2048 wrap=3155 err=0
+#stat mode=ring raw=284 mv=228 raw2=0 total=124704 drop=33680 avail=0 cap=2048 wrap=3897 err=0
+#ok flush
+#stat mode=ring raw=272 mv=219 raw2=0 total=148464 drop=33680 avail=0 cap=2048 wrap=4639 err=0
